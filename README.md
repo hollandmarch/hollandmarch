@@ -15,6 +15,6 @@
 </div>
  &nbsp;<div align="center">
   
-ㅤㅤㅤㅤ[𝙧𝙚𝙣𝙩𝙧𝙮](https://rentry.co/bully55)ㅤㅤ <img width="30" height="30" alt="Tumblr_l_21624958517596" src="https://github.com/user-attachments/assets/f4a166b2-eb54-4209-9503-2434e89dc8e2" />ㅤㅤ [𝙨𝙞𝙜𝙣 𝙢𝙮 𝙖𝙩𝙖](https://adamfckingstinks.atabook.org/)ㅤㅤ
+ㅤㅤㅤㅤ[𝙧𝙚𝙣𝙩𝙧𝙮](https://rentry.co/croquetcollective)ㅤㅤ <img width="30" height="30" alt="Tumblr_l_21624958517596" src="https://github.com/user-attachments/assets/f4a166b2-eb54-4209-9503-2434e89dc8e2" />ㅤㅤ [𝙨𝙞𝙜𝙣 𝙢𝙮 𝙖𝙩𝙖](https://adamfckingstinks.atabook.org/)ㅤㅤ
 &nbsp;<div align="center">
 <img width="1075" height="421" alt="Untitled9_20260811020630" src="https://github.com/user-attachments/assets/a05ab9fc-7a60-43a4-91a6-4f0125f2976d" />
